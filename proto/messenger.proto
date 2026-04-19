@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package pb;
+
+option go_package = "dift_backend_go/messaging-service/internal/pb";
+
+import "google/protobuf/timestamp.proto";
+
+message Message {
+  string id = 1; // Unique message ID (e.g., UUID or MongoDB ObjectID)
+  string conversation_id = 2; // ID linking this message to a specific chat (e.g., trip_id)
+  string from = 3; // Sender's User ID
+  string to = 4; // Recipient's User ID
+  string content = 5; // Message text
+  google.protobuf.Timestamp timestamp = 6; // Time message was sent
+}

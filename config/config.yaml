@@ -1,0 +1,18 @@
+server:
+  websocket_port: 8085
+
+nats:
+  url: "nats://nats:4222"
+  delivery_prefix: "messages.delivery"
+
+mongo:
+  uri: "mongodb://mongo:27017"
+  database: "messaging"
+  collection: "messages"
+
+redis:
+  url: "redis:6379"
+  password: ""
+  db: 0
+
+log_level: "info"
